@@ -14,11 +14,12 @@ known_languages:
     - C#
     - Java
     - Python
+    - SQL
 passions:
   - programming
   - gaming
   - motorsport
-current_focus: surviving the Italian exam
+current_focus: Volontariato in Croce Azzurra ODV
 ```
 
 Some tools I have used:
